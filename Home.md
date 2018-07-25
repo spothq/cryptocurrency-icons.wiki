@@ -59,7 +59,7 @@ Just copy the same in the Preferences, and then you can apply them in the bottom
 
 Once done, that's it. You're ready to export. You don't need to create any extra folders because that'll happen automatically due to the `/` in the Artboard name.
 
-Additionally, you can compress the images or optimize the SVGs with ImageOptim or SVGO.
+Additionally, you can compress the images or optimize the SVGs with ImageOptim (Make sure `svgcleaner` is not enabled as it ruins the icons) or SVGO.
 
 ## Committing
 
